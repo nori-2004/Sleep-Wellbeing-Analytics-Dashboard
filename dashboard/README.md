@@ -1,4 +1,4 @@
-# 🌙 git remote add origin https://github.com/nori-2004/Sleep-Wellbeing-Analytics-Dashboard.git
+# 🌙 Sleep & Wellbeing Analytics Dashboard
 
 An interactive dashboard analyzing the relationship between mobile screen time, sleep quality, and stress levels across 15,000 participants.
 
